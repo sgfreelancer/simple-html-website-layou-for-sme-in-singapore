@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SME Singapore</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background: #0a1f44;
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    background: url('https://via.placeholder.com/1500x500') no-repeat center/cover;
+    color: white;
+    padding: 120px 50px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.hero button {
+    padding: 10px 20px;
+    background: #ff6600;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Sections */
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+.services {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.service-box {
+    width: 30%;
+    padding: 20px;
+    margin: 10px;
+    background: #f4f4f4;
+}
+
+/* Contact */
+.contact input, .contact textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* Footer */
+footer {
+    background: #0a1f44;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+    <h1>SME SG</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero -->
+<div class="hero">
+    <h2>Empowering SMEs in Singapore</h2>
+    <p>Your trusted partner for business growth</p>
+    <button>Get Started</button>
+</div>
+
+<!-- About -->
+<section>
+    <h2>About Us</h2>
+    <p>We support small and medium enterprises in Singapore with innovative solutions, digital transformation, and business consulting.</p>
+</section>
+
+<!-- Services -->
+<section>
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service-box">
+            <h3>Web Development</h3>
+            <p>Modern and responsive websites for your business.</p>
+        </div>
+        <div class="service-box">
+            <h3>Digital Marketing</h3>
+            <p>Grow your online presence and reach more customers.</p>
+        </div>
+        <div class="service-box">
+            <h3>Business Consulting</h3>
+            <p>Expert advice to scale your SME efficiently.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="contact">
+    <h2>Contact Us</h2>
+    <input type="text" placeholder="Your Name"><br>
+    <input type="email" placeholder="Your Email"><br>
+    <textarea placeholder="Your Message"></textarea><br>
+    <button>Send Message</button>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 SME Singapore | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
